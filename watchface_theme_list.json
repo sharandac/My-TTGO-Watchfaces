@@ -60,6 +60,12 @@
 		"download": "https://raw.githubusercontent.com/PGNetHun/PG-TTGO-Watchfaces/main/Pacman/watchface.tar.gz"
 	},
 	{
+		"name": "Rivage - Crique Azur (Norulab)",
+		"url": "https://raw.githubusercontent.com/Norulab/My-TTGO-Watchfaces/rivage-v1.0.0/norulab-rivage",
+		"home_url": "https://github.com/Norulab/My-TTGO-Watchfaces/tree/rivage-v1.0.0/norulab-rivage",
+		"download": "https://raw.githubusercontent.com/Norulab/My-TTGO-Watchfaces/rivage-v1.0.0/norulab-rivage/watchface.tar.gz"
+	},
+	{
 		"name": "Simpsons - 1",
 		"url": "https://raw.githubusercontent.com/PGNetHun/PG-TTGO-Watchfaces/main/Simpsons-1",
 		"download": "https://raw.githubusercontent.com/PGNetHun/PG-TTGO-Watchfaces/main/Simpsons-1/watchface.tar.gz"
